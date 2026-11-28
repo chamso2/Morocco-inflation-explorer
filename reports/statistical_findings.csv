@@ -1,0 +1,11 @@
+﻿Analysis,Period,Result,Statistical method,Interpretation
+National cumulative CPI change,Aug 2017 – Aug 2026,19.84% increase,CPI index comparison,The national general CPI index increased over the period.
+Highest cumulative category increase,Aug 2017 – Aug 2026,"Alcohol, tobacco and narcotics: 50.75%",CPI index comparison,This category recorded the largest cumulative increase among the selected categories.
+Highest category volatility,2018 – 2026,Food: standard deviation 5.664,Descriptive statistics,Food inflation showed the greatest variability among the selected categories.
+Geographic differences,Sep 2025 – Aug 2026,Friedman chi-square = 76.16; p < 0.001,Friedman test,Evidence of differences in the distributions of monthly inflation across cities.
+Effect size,Sep 2025 – Aug 2026,Kendall's W = 0.3734,Kendall's W,The Friedman result has a moderate-sized concordance measure.
+Model fit,Sep 2025 – Aug 2026,R-squared: 0.4705 to 0.6621,Fixed-effects regression,Adding city indicators improved the in-sample model fit.
+Pairwise city comparisons,Sep 2025 – Aug 2026,0 of 153 significant after adjustment,Pairwise Wilcoxon tests with multiple-testing correction,No individual city pair remained statistically significant after adjustment.
+Temporal autocorrelation,2018–2026,Ljung–Box Q(6) = 465.91; Q(12) = 625.80; both p < 0.001,Ljung–Box test,Strong autocorrelation detected in monthly YoY inflation observations.
+Regression heteroscedasticity,Sep 2025 – Aug 2026,Breusch-Pagan LM = 107.9232; p < 0.001,Breusch-Pagan test,Evidence of non-constant residual variance; conventional OLS inference requires caution.
+Geographic robustness check,Sep 2025 – Aug 2026,Friedman chi-square = 7.8564; p = 0.9695; Kendall's W = 0.0385,Friedman test on MoM inflation,No statistically significant geographic differences detected in monthly inflation. The original YoY finding was not reproduced.
